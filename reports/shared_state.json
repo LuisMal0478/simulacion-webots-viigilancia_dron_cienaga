@@ -1,0 +1,400 @@
+{
+  "timestamp": "2026-06-10T11:59:33.900992",
+  "sim_time": 409.6,
+  "total_mensajes": 3715,
+  "total_alertas": 1019,
+  "alertas_por_nivel": {
+    "LOW": 614,
+    "MEDIUM": 291,
+    "HIGH": 114
+  },
+  "drones": {
+    "1": {
+      "id": 1,
+      "zone": "norte",
+      "state": "PATROL",
+      "position": {
+        "x": 5.29,
+        "y": 14.01,
+        "z": 53.07
+      },
+      "dist": 1769.4,
+      "alertas": 641,
+      "waypoint": 5
+    },
+    "2": {
+      "id": 2,
+      "zone": "sur",
+      "state": "PATROL",
+      "position": {
+        "x": 44.62,
+        "y": 14.01,
+        "z": -23.97
+      },
+      "dist": 1768.0,
+      "alertas": 650,
+      "waypoint": 3
+    },
+    "3": {
+      "id": 3,
+      "zone": "central",
+      "state": "PATROL",
+      "position": {
+        "x": -39.09,
+        "y": 14.01,
+        "z": -22.51
+      },
+      "dist": 1927.7,
+      "alertas": 703,
+      "waypoint": 7
+    }
+  },
+  "ultimas_alertas": [
+    {
+      "timestamp": "2026-06-10T11:59:24.823938",
+      "sim_time": 406.7,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 22.42,
+        "y": 14.02,
+        "z": 55.16
+      },
+      "detections": [
+        {
+          "class": "vehiculo",
+          "confidence": 0.969,
+          "bbox": [
+            252,
+            78,
+            317,
+            130
+          ],
+          "world_pos": {
+            "x": 22.94,
+            "z": 54.38
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:25.552140",
+      "sim_time": 407.0,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 20.52,
+        "y": 14.01,
+        "z": 54.92
+      },
+      "detections": [
+        {
+          "class": "vehiculo",
+          "confidence": 0.6461,
+          "bbox": [
+            191,
+            124,
+            246,
+            169
+          ],
+          "world_pos": {
+            "x": 18.57,
+            "z": 47.45
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:26.248247",
+      "sim_time": 407.4,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "MEDIUM",
+      "description": "Vehiculo detenido en zona de alta circulacion (~4 personas, horario nocturno)",
+      "position": {
+        "x": 18.62,
+        "y": 14.01,
+        "z": 54.69
+      },
+      "detections": [
+        {
+          "class": "grupo_personas",
+          "confidence": 0.829,
+          "bbox": [
+            21,
+            172,
+            99,
+            194
+          ],
+          "world_pos": {
+            "x": 10.96,
+            "z": 58.65
+          }
+        },
+        {
+          "class": "vehiculo",
+          "confidence": 0.755,
+          "bbox": [
+            46,
+            115,
+            83,
+            141
+          ],
+          "world_pos": {
+            "x": 13.66,
+            "z": 50.05
+          }
+        },
+        {
+          "class": "persona",
+          "confidence": 0.832,
+          "bbox": [
+            26,
+            172,
+            41,
+            194
+          ],
+          "world_pos": {
+            "x": 10.96,
+            "z": 58.65
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:26.930958",
+      "sim_time": 407.7,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "MEDIUM",
+      "description": "Vehiculo detenido en zona de alta circulacion (~4 personas, horario nocturno)",
+      "position": {
+        "x": 16.71,
+        "y": 14.02,
+        "z": 54.46
+      },
+      "detections": [
+        {
+          "class": "grupo_personas",
+          "confidence": 0.906,
+          "bbox": [
+            188,
+            42,
+            222,
+            74
+          ],
+          "world_pos": {
+            "x": 9.01,
+            "z": 50.79
+          }
+        },
+        {
+          "class": "persona",
+          "confidence": 0.795,
+          "bbox": [
+            193,
+            42,
+            208,
+            74
+          ],
+          "world_pos": {
+            "x": 9.01,
+            "z": 50.79
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:27.750682",
+      "sim_time": 408.0,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 14.81,
+        "y": 14.02,
+        "z": 54.23
+      },
+      "detections": [
+        {
+          "class": "objeto_abandonado",
+          "confidence": 0.567,
+          "bbox": [
+            183,
+            143,
+            259,
+            202
+          ],
+          "world_pos": {
+            "x": 11.22,
+            "z": 54.52
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:29.468264",
+      "sim_time": 408.3,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 12.91,
+        "y": 14.01,
+        "z": 54.0
+      },
+      "detections": [
+        {
+          "class": "vehiculo",
+          "confidence": 0.716,
+          "bbox": [
+            259,
+            179,
+            330,
+            233
+          ],
+          "world_pos": {
+            "x": 7.56,
+            "z": 58.13
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:30.765785",
+      "sim_time": 408.6,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 11.0,
+        "y": 14.0,
+        "z": 53.77
+      },
+      "detections": [
+        {
+          "class": "persona",
+          "confidence": 0.715,
+          "bbox": [
+            252,
+            189,
+            272,
+            223
+          ],
+          "world_pos": {
+            "x": 6.22,
+            "z": 46.89
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:32.049748",
+      "sim_time": 409.0,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "MEDIUM",
+      "description": "Vehiculo detenido en zona de alta circulacion (horario nocturno)",
+      "position": {
+        "x": 9.1,
+        "y": 14.02,
+        "z": 53.54
+      },
+      "detections": [
+        {
+          "class": "persona",
+          "confidence": 0.811,
+          "bbox": [
+            38,
+            168,
+            89,
+            206
+          ],
+          "world_pos": {
+            "x": 14.86,
+            "z": 58.05
+          }
+        },
+        {
+          "class": "objeto_abandonado",
+          "confidence": 0.769,
+          "bbox": [
+            162,
+            5,
+            231,
+            51
+          ],
+          "world_pos": {
+            "x": 4.14,
+            "z": 47.98
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:32.899429",
+      "sim_time": 409.3,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 7.19,
+        "y": 14.02,
+        "z": 53.3
+      },
+      "detections": [
+        {
+          "class": "objeto_abandonado",
+          "confidence": 0.666,
+          "bbox": [
+            273,
+            32,
+            333,
+            75
+          ],
+          "world_pos": {
+            "x": 13.46,
+            "z": 55.94
+          }
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-06-10T11:59:33.899580",
+      "sim_time": 409.6,
+      "drone_id": 1,
+      "zone": "norte",
+      "risk_level": "LOW",
+      "description": "Transito normal de personas (horario nocturno)",
+      "position": {
+        "x": 5.29,
+        "y": 14.01,
+        "z": 53.07
+      },
+      "detections": [
+        {
+          "class": "persona",
+          "confidence": 0.902,
+          "bbox": [
+            54,
+            153,
+            106,
+            209
+          ],
+          "world_pos": {
+            "x": 5.65,
+            "z": 51.76
+          }
+        }
+      ]
+    }
+  ]
+}
